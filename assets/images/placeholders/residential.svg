@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900">
+<rect width="1400" height="900" fill="#e9e7e1"/>
+<path d="M0 690 L420 390 L760 610 L1050 300 L1400 560 L1400 900 L0 900Z" fill="#d4d0c7"/>
+<path d="M170 700V360H520V700M520 700V470H900V700M900 700V250H1200V700" fill="none" stroke="#77766f" stroke-width="5"/>
+<path d="M170 360L345 245L520 360M900 250L1050 135L1200 250" fill="none" stroke="#77766f" stroke-width="5"/>
+<text x="90" y="105" font-family="Arial,sans-serif" font-size="28" letter-spacing="7" fill="#55534d">THACH + ARCHITECTURE</text>
+<text x="90" y="790" font-family="Arial,sans-serif" font-size="44" fill="#33312d">RESIDENTIAL HOUSE</text>
+<text x="90" y="840" font-family="Arial,sans-serif" font-size="22" letter-spacing="3" fill="#68665f">IMAGE PLACEHOLDER</text>
+</svg>

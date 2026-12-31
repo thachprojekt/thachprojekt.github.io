@@ -1,0 +1,190 @@
+[
+  {
+    "id": "residential-house",
+    "title": "Residential House",
+    "category": "Architecture",
+    "year": "2026",
+    "location": "Potsdam, Germany",
+    "role": "Architectural Design",
+    "status": "Concept",
+    "featured": true,
+    "includeInPdf": true,
+    "cover": "assets/images/placeholders/residential.svg",
+    "summary": "A contemporary residential study exploring proportion, daylight and a calm relationship between interior and exterior space.",
+    "description": "Replace this text with the project brief, design concept and key decisions. Keep the description concise and focus on your own contribution.",
+    "facts": [
+      {
+        "label": "Project type",
+        "value": "Residential"
+      },
+      {
+        "label": "Year",
+        "value": "2026"
+      },
+      {
+        "label": "Location",
+        "value": "Potsdam, Germany"
+      },
+      {
+        "label": "Role",
+        "value": "Architectural Design"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Concept",
+        "text": "Describe the initial idea, spatial strategy, material approach and relationship to the site."
+      }
+    ],
+    "gallery": [
+      {
+        "image": "assets/images/placeholders/residential.svg",
+        "caption": "Exterior perspective"
+      },
+      {
+        "image": "assets/images/placeholders/drawing.svg",
+        "caption": "Plan / section drawing"
+      }
+    ]
+  },
+  {
+    "id": "office-building",
+    "title": "Office Building",
+    "category": "Architecture",
+    "year": "2025",
+    "location": "Vietnam",
+    "role": "Architectural Design",
+    "status": "Completed",
+    "featured": true,
+    "includeInPdf": true,
+    "cover": "assets/images/placeholders/office.svg",
+    "summary": "A workplace project focused on a clear structural rhythm and an adaptable office environment.",
+    "description": "Replace this text with a short overview of the building, its context and your responsibilities.",
+    "facts": [
+      {
+        "label": "Project type",
+        "value": "Office"
+      },
+      {
+        "label": "Year",
+        "value": "2025"
+      },
+      {
+        "label": "Location",
+        "value": "Vietnam"
+      },
+      {
+        "label": "Role",
+        "value": "Architectural Design"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Design approach",
+        "text": "Explain the design logic, circulation, façade strategy and material choices."
+      }
+    ],
+    "gallery": [
+      {
+        "image": "assets/images/placeholders/office.svg",
+        "caption": "Exterior study"
+      },
+      {
+        "image": "assets/images/placeholders/drawing.svg",
+        "caption": "Technical drawing"
+      }
+    ]
+  },
+  {
+    "id": "structural-design",
+    "title": "Structural Design",
+    "category": "Structural Engineering",
+    "year": "2025",
+    "location": "Vietnam",
+    "role": "Structural Engineering",
+    "status": "Design",
+    "featured": false,
+    "includeInPdf": true,
+    "cover": "assets/images/placeholders/drawing.svg",
+    "summary": "A structural design study bringing together load paths, member sizing and buildable detailing.",
+    "description": "Add the structural system, design criteria, software and the scope of your engineering work.",
+    "facts": [
+      {
+        "label": "Project type",
+        "value": "Structural engineering"
+      },
+      {
+        "label": "Year",
+        "value": "2025"
+      },
+      {
+        "label": "Location",
+        "value": "Vietnam"
+      },
+      {
+        "label": "Role",
+        "value": "Structural design"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Engineering scope",
+        "text": "Describe the structural concept, analysis, design checks and connection details you were responsible for."
+      }
+    ],
+    "gallery": [
+      {
+        "image": "assets/images/placeholders/drawing.svg",
+        "caption": "Structural drawing"
+      },
+      {
+        "image": "assets/images/placeholders/drawing.svg",
+        "caption": "Detail study"
+      }
+    ]
+  },
+  {
+    "id": "interior-study",
+    "title": "Interior Study",
+    "category": "Interior Design",
+    "year": "2024",
+    "location": "Vietnam",
+    "role": "Interior Design",
+    "status": "Concept",
+    "featured": false,
+    "includeInPdf": false,
+    "cover": "assets/images/placeholders/interior.svg",
+    "summary": "An interior exploration of natural materials, restrained detailing and functional clarity.",
+    "description": "Replace with the project narrative and your design contribution.",
+    "facts": [
+      {
+        "label": "Project type",
+        "value": "Interior"
+      },
+      {
+        "label": "Year",
+        "value": "2024"
+      },
+      {
+        "label": "Location",
+        "value": "Vietnam"
+      },
+      {
+        "label": "Role",
+        "value": "Interior design"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Material palette",
+        "text": "Describe the materials, lighting and spatial atmosphere."
+      }
+    ],
+    "gallery": [
+      {
+        "image": "assets/images/placeholders/interior.svg",
+        "caption": "Interior perspective"
+      }
+    ]
+  }
+]
